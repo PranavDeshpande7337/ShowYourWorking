@@ -1,0 +1,40 @@
+# Raw logs and run files hold model outputs
+logs/
+*.log
+*.jsonl
+!data/labels.jsonl
+!data/relabels.jsonl
+*_runs*
+*_control.jsonl
+results/*.csv
+meta/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*token*
+secrets*
+
+# Python and notebooks
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Models, archives, local copies
+*.gguf
+*.safetensors
+*.zip
+ShowYourWorking/
+syw_app.py
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

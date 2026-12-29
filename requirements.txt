@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+pydantic
+numpy
+matplotlib
+datasets
+sentence-transformers
+pytest

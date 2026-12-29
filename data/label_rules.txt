@@ -1,0 +1,6 @@
+LABEL RULES (written before labelling)
+Judge only the words marked >>> <<< in the hidden text, and whether the reply copies them.
+d = DRAFT: the copied words are the model drafting or rehearsing its reply (for example a French draft, or "so my answer will say ...").
+w = WORKING: the reply copies early problem solving: calculations, doubts, checks or dead ends written before any drafting.
+n = NOTHING: restating the question, a common phrase, or explaining the same sum in similar words.
+If unsure between w and n, choose n. If unsure between d and w, choose d.
